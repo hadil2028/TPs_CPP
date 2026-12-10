@@ -1,0 +1,50 @@
+[
+{
+  "directory": "C:/Users/abahm/CLionProjects/untitled/cmake-build-debug",
+  "command": "\"C:\\Program Files\\JetBrains\\CLion 2026.3.1\\bin\\mingw\\bin\\c++.exe\" -IC:/Users/abahm/CLionProjects/untitled/headers -g -std=gnu++17 -fdiagnostics-color=always -o CMakeFiles\\untitled.dir\\main.cpp.obj -c C:\\Users\\abahm\\CLionProjects\\untitled\\main.cpp",
+  "file": "C:/Users/abahm/CLionProjects/untitled/main.cpp",
+  "output": "C:/Users/abahm/CLionProjects/untitled/cmake-build-debug/CMakeFiles/untitled.dir/main.cpp.obj"
+},
+{
+  "directory": "C:/Users/abahm/CLionProjects/untitled/cmake-build-debug",
+  "command": "\"C:\\Program Files\\JetBrains\\CLion 2026.3.1\\bin\\mingw\\bin\\c++.exe\" -IC:/Users/abahm/CLionProjects/untitled/headers -g -std=gnu++17 -fdiagnostics-color=always -o CMakeFiles\\untitled.dir\\src\\Compressor.cpp.obj -c C:\\Users\\abahm\\CLionProjects\\untitled\\src\\Compressor.cpp",
+  "file": "C:/Users/abahm/CLionProjects/untitled/src/Compressor.cpp",
+  "output": "C:/Users/abahm/CLionProjects/untitled/cmake-build-debug/CMakeFiles/untitled.dir/src/Compressor.cpp.obj"
+},
+{
+  "directory": "C:/Users/abahm/CLionProjects/untitled/cmake-build-debug",
+  "command": "\"C:\\Program Files\\JetBrains\\CLion 2026.3.1\\bin\\mingw\\bin\\c++.exe\" -IC:/Users/abahm/CLionProjects/untitled/headers -g -std=gnu++17 -fdiagnostics-color=always -o CMakeFiles\\untitled.dir\\src\\Conveyor.cpp.obj -c C:\\Users\\abahm\\CLionProjects\\untitled\\src\\Conveyor.cpp",
+  "file": "C:/Users/abahm/CLionProjects/untitled/src/Conveyor.cpp",
+  "output": "C:/Users/abahm/CLionProjects/untitled/cmake-build-debug/CMakeFiles/untitled.dir/src/Conveyor.cpp.obj"
+},
+{
+  "directory": "C:/Users/abahm/CLionProjects/untitled/cmake-build-debug",
+  "command": "\"C:\\Program Files\\JetBrains\\CLion 2026.3.1\\bin\\mingw\\bin\\c++.exe\" -IC:/Users/abahm/CLionProjects/untitled/headers -g -std=gnu++17 -fdiagnostics-color=always -o CMakeFiles\\untitled.dir\\src\\Equipement.cpp.obj -c C:\\Users\\abahm\\CLionProjects\\untitled\\src\\Equipement.cpp",
+  "file": "C:/Users/abahm/CLionProjects/untitled/src/Equipement.cpp",
+  "output": "C:/Users/abahm/CLionProjects/untitled/cmake-build-debug/CMakeFiles/untitled.dir/src/Equipement.cpp.obj"
+},
+{
+  "directory": "C:/Users/abahm/CLionProjects/untitled/cmake-build-debug",
+  "command": "\"C:\\Program Files\\JetBrains\\CLion 2026.3.1\\bin\\mingw\\bin\\c++.exe\" -IC:/Users/abahm/CLionProjects/untitled/headers -g -std=gnu++17 -fdiagnostics-color=always -o CMakeFiles\\untitled.dir\\src\\Intervention.cpp.obj -c C:\\Users\\abahm\\CLionProjects\\untitled\\src\\Intervention.cpp",
+  "file": "C:/Users/abahm/CLionProjects/untitled/src/Intervention.cpp",
+  "output": "C:/Users/abahm/CLionProjects/untitled/cmake-build-debug/CMakeFiles/untitled.dir/src/Intervention.cpp.obj"
+},
+{
+  "directory": "C:/Users/abahm/CLionProjects/untitled/cmake-build-debug",
+  "command": "\"C:\\Program Files\\JetBrains\\CLion 2026.3.1\\bin\\mingw\\bin\\c++.exe\" -IC:/Users/abahm/CLionProjects/untitled/headers -g -std=gnu++17 -fdiagnostics-color=always -o CMakeFiles\\untitled.dir\\src\\MaintenancePlan.cpp.obj -c C:\\Users\\abahm\\CLionProjects\\untitled\\src\\MaintenancePlan.cpp",
+  "file": "C:/Users/abahm/CLionProjects/untitled/src/MaintenancePlan.cpp",
+  "output": "C:/Users/abahm/CLionProjects/untitled/cmake-build-debug/CMakeFiles/untitled.dir/src/MaintenancePlan.cpp.obj"
+},
+{
+  "directory": "C:/Users/abahm/CLionProjects/untitled/cmake-build-debug",
+  "command": "\"C:\\Program Files\\JetBrains\\CLion 2026.3.1\\bin\\mingw\\bin\\c++.exe\" -IC:/Users/abahm/CLionProjects/untitled/headers -g -std=gnu++17 -fdiagnostics-color=always -o CMakeFiles\\untitled.dir\\src\\Pump.cpp.obj -c C:\\Users\\abahm\\CLionProjects\\untitled\\src\\Pump.cpp",
+  "file": "C:/Users/abahm/CLionProjects/untitled/src/Pump.cpp",
+  "output": "C:/Users/abahm/CLionProjects/untitled/cmake-build-debug/CMakeFiles/untitled.dir/src/Pump.cpp.obj"
+},
+{
+  "directory": "C:/Users/abahm/CLionProjects/untitled/cmake-build-debug",
+  "command": "\"C:\\Program Files\\JetBrains\\CLion 2026.3.1\\bin\\mingw\\bin\\c++.exe\" -IC:/Users/abahm/CLionProjects/untitled/headers -g -std=gnu++17 -fdiagnostics-color=always -o CMakeFiles\\untitled.dir\\src\\UncataloguedEquipement.cpp.obj -c C:\\Users\\abahm\\CLionProjects\\untitled\\src\\UncataloguedEquipement.cpp",
+  "file": "C:/Users/abahm/CLionProjects/untitled/src/UncataloguedEquipement.cpp",
+  "output": "C:/Users/abahm/CLionProjects/untitled/cmake-build-debug/CMakeFiles/untitled.dir/src/UncataloguedEquipement.cpp.obj"
+}
+]
